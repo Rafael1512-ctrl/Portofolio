@@ -855,38 +855,51 @@ main {
 
 .skills-title { margin-bottom: 20px; }
 
-.skills-list { padding: 20px; }
-
-
-.skills-item:not(:last-child) { margin-bottom: 15px; }
-
-.skill .title-wrapper {
-  display: flex;
-  align-items: center;
-  gap: 5px;
-  margin-bottom: 8px;
+.tech-stack-list {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 12px;
+  padding: 16px;
 }
 
-.skill .title-wrapper span {
-  color: var(--light-gray);
+.tech-stack-item {
+  display: flex;
+  min-width: 0;
+  min-height: 92px;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 9px;
+  padding: 12px 6px;
+  border: 1px solid var(--jet);
+  border-radius: 12px;
+  background: var(--bg-gradient-jet);
+  color: var(--white-2);
   font-size: var(--fs-7);
-  font-weight: var(--fw-300);
-  flex: 1;
-  text-align: right;
+  text-align: center;
+}
+
+.tech-stack-item img {
+  width: 36px;
+  height: 36px;
+  object-fit: contain;
+}
+
+.tech-stack-item img.is-monochrome {
+  filter: brightness(0) invert(1);
+}
+
+.tech-stack-item span {
+  max-width: 100%;
   overflow-wrap: anywhere;
 }
 
-.skill-progress-bg {
-  background: var(--jet);
-  width: 100%;
-  height: 8px;
-  border-radius: 10px;
-}
-
-.skill-progress-fill {
-  background: var(--text-gradient-yellow);
-  height: 100%;
-  border-radius: inherit;
+@media (min-width: 580px) {
+  .tech-stack-list {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 14px;
+    padding: 20px;
+  }
 }
 
 
