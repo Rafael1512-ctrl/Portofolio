@@ -1,44 +1,36 @@
-# vCard - Personal portfolio
+# Rafael Adiputra Hanjoyo — Portfolio
 
-![GitHub repo size](https://img.shields.io/github/repo-size/codewithsadee/vcard-personal-portfolio)
-![GitHub stars](https://img.shields.io/github/stars/codewithsadee/vcard-personal-portfolio?style=social)
-![GitHub forks](https://img.shields.io/github/forks/codewithsadee/vcard-personal-portfolio?style=social)
-[![Twitter Follow](https://img.shields.io/twitter/follow/codewithsadee_?style=social)](https://twitter.com/intent/follow?screen_name=codewithsadee_)
-[![YouTube Video Views](https://img.shields.io/youtube/views/SoxmIlgf2zM?style=social)](https://youtu.be/SoxmIlgf2zM)
+Personal portfolio website showcasing my projects, technical skills, education, and experience as an Informatics Engineering student and web developer.
 
-vCard is a fully responsive personal portfolio website, responsive for all devices, built using HTML, CSS, and JavaScript.
+**Live site:** [Open portfolio](https://rafael1512-ctrl.github.io/Portofolio/)  
 
-## Demo
+## About Me
 
-![vCard Desktop Demo](./website-demo-image/desktop.png "Desktop Demo")
-![vCard Mobile Demo](./website-demo-image/mobile.png "Mobile Demo")
+I'm an Informatics Engineering student at Maranatha Christian University in Bandung, Indonesia. I build full-stack applications for practical problems, including CV analysis tools, inventory systems, and web applications.
 
-## Prerequisites
+I enjoy working across the stack—from designing application workflows and building features to refining the user interface. Outside development, I tutor mathematics and help lead campus futsal activities.
 
-Before you begin, ensure you have met the following requirements:
+## Featured Projects
 
-* [Git](https://git-scm.com/downloads "Download Git") must be installed on your operating system.
+- **[AI Skill Evidence Builder](https://github.com/Rafael1512-ctrl/AI-Skill-Evidence-Builder)** — CV analysis and candidate-screening platform with evidence-linked scoring.
+- **[InApp Lab Inventory](https://github.com/Rafael1512-ctrl/Capstone2)** — Laboratory inventory and procurement system with role-based access and approval workflows.
+- **[Klinik Gigi Zenith](https://github.com/Rafael1512-ctrl/Tubes/tree/main/klinik-gigi)** — Dental clinic management system for appointments, records, inventory, and reports.
+- **[Didaction Healthcare](https://github.com/Theofilusvk/DidactionHealthcare)** — Team project for healthcare risk prediction; contributed exports, planning features, and UI updates.
+- **[Budget Tracker](https://github.com/Febrian123-create/Aplikasi-Budget-Tracker)** — Team project; contributed transaction, export, and wishlist features.
+- **[Semarang Food Explorer](https://rafael1512-ctrl.github.io/semarangfoodexplorer/index.html)** — Website for exploring food recommendations in Semarang.
+- **[Balloon Rush](https://github.com/Rafael1512-ctrl/Grafkom)** — Browser game built with JavaScript and HTML Canvas.
 
-## Installing vCard
+## Technologies
 
-To install **vCard**, follow these steps:
+**This portfolio:** HTML, CSS, JavaScript  
+**Project experience:** React, TypeScript, Node.js, Express, Laravel, MySQL, PostgreSQL  
+**Team project tools:** FastAPI, XGBoost
 
-Linux and macOS:
+## Run Locally
 
-```bash
-sudo git clone https://github.com/codewithsadee/vcard-personal-portfolio.git
-```
+This is a static website and does not require a build step.
 
-Windows:
-
-```bash
-git clone https://github.com/codewithsadee/vcard-personal-portfolio.git
-```
-
-## Contact
-
-If you want to contact me you can reach me at [Twitter](https://www.x.com/codewithsadee_).
-
-## License
-
-MIT
+1. Clone the repository:
+   ```bash
+   git clone https://github.com/Rafael1512-ctrl/Portofolio.git
+   cd Portofolio
